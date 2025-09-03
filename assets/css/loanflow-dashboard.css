@@ -1,0 +1,26 @@
+.loan-dashboard {
+    display: grid;
+    gap: 20px;
+}
+.loan-card {
+    padding: 20px;
+    border-radius: 8px;
+    background: #f9f9f9;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.loan-status-publish { border-left: 5px solid #28a745; }
+.loan-status-pending { border-left: 5px solid #ffc107; }
+.loan-status-draft { border-left: 5px solid #6c757d; }
+.loan-status-rejected { border-left: 5px solid #dc3545; }
+.button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 16px;
+    background: #0073aa;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+.button:hover {
+    background: #005177;
+}
